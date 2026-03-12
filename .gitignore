@@ -1,0 +1,9 @@
+# Build output
+TriCore Debug (TASKING)/
+TriCore Release (TASKING)/
+
+# IDE workspace
+.ads/
+
+# Claude Code local
+.claude/
